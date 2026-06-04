@@ -1,0 +1,18 @@
+@model CadastroAlunosApp.Models.ImcViewModel
+
+<div class="container mt-4">
+    <div class="card border-primary">
+        <div class="card-header bg-primary text-white">
+            <h3>📊 Resultado do IMC</h3>
+        </div>
+        <div class="card-body">
+            <p><strong>Peso Informado:</strong> @Model.Peso kg</p>
+            <p><strong>Altura Informada:</strong> @Model.Altura m</p>
+            <p><strong>Índice de Massa Corporal:</strong> @Model.ResultadoImc.ToString("F2")</p>
+            <p><strong>Classificação:</strong> <span class="badge bg-info text-dark">@Model.Classificacao</span></p>
+        </div>
+        <div class="card-footer">
+            <a asp-action="Calcular" class="btn btn-outline-primary">Realizar Novo Cálculo</a>
+        </div>
+    </div>
+</div>

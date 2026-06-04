@@ -1,0 +1,20 @@
+@model CadastroAlunosApp.Models.Aluno
+
+<div class="container mt-4">
+    <div class="card border-success">
+        <div class="card-header bg-success text-white">
+            <h3>🎉 Aluno Cadastrado com Sucesso!</h3>
+        </div>
+        <div class="card-body">
+            <p><strong>Nome:</strong> @Model.Nome</p>
+            <p><strong>E-mail:</strong> @Model.Email</p>
+            <p><strong>RA:</strong> @Model.RA</p>
+            <p><strong>Idade:</strong> @Model.Idade anos</p>
+            <p><strong>Curso:</strong> @Model.Curso</p>
+            <p><strong>Data de Nascimento:</strong> @Model.DataNascimento.ToString("dd/MM/yyyy")</p>
+        </div>
+        <div class="card-footer">
+            <a asp-action="Cadastrar" class="btn btn-outline-success">Cadastrar Novo Aluno</a>
+        </div>
+    </div>
+</div>

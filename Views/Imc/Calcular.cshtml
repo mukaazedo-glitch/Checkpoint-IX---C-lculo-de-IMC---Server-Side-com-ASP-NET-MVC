@@ -1,0 +1,22 @@
+@model CadastroAlunosApp.Models.ImcViewModel
+
+<div class="container mt-4">
+    <h2>Cálculo de IMC</h2>
+    <hr />
+
+    <form asp-action="Calcular" method="post">
+        <div class="mb-3">
+            <label asp-for="Peso" class="form-label">Peso (kg)</label>
+            <input asp-for="Peso" class="form-control" step="0.1" />
+            <span asp-validation-for="Peso" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Altura" class="form-label">Altura (m)</label>
+            <input asp-for="Altura" class="form-control" step="0.01" />
+            <span asp-validation-for="Altura" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Calcular IMC</button>
+    </form>
+</div>

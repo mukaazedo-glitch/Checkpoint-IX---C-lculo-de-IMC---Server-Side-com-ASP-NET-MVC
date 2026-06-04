@@ -1,0 +1,67 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Checkpoint_IX___C_lculo_de_IMC___Server_Side_com_ASP_NET_MVC
+build_property.RootNamespace = Checkpoint_IX___C_lculo_de_IMC___Server_Side_com_ASP_NET_MVC
+build_property.ProjectDir = /workspaces/Checkpoint-IX---C-lculo-de-IMC---Server-Side-com-ASP-NET-MVC/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /workspaces/Checkpoint-IX---C-lculo-de-IMC---Server-Side-com-ASP-NET-MVC
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[/workspaces/Checkpoint-IX---C-lculo-de-IMC---Server-Side-com-ASP-NET-MVC/Views/Cadastrar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2FkYXN0cmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Checkpoint-IX---C-lculo-de-IMC---Server-Side-com-ASP-NET-MVC/Views/Confirmacao.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29uZmlybWFjYW8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Checkpoint-IX---C-lculo-de-IMC---Server-Side-com-ASP-NET-MVC/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Checkpoint-IX---C-lculo-de-IMC---Server-Side-com-ASP-NET-MVC/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Qcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Checkpoint-IX---C-lculo-de-IMC---Server-Side-com-ASP-NET-MVC/Views/Imc/Calcular.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSW1jL0NhbGN1bGFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Checkpoint-IX---C-lculo-de-IMC---Server-Side-com-ASP-NET-MVC/Views/Imc/Resultado.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSW1jL1Jlc3VsdGFkby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Checkpoint-IX---C-lculo-de-IMC---Server-Side-com-ASP-NET-MVC/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Checkpoint-IX---C-lculo-de-IMC---Server-Side-com-ASP-NET-MVC/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Checkpoint-IX---C-lculo-de-IMC---Server-Side-com-ASP-NET-MVC/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Checkpoint-IX---C-lculo-de-IMC---Server-Side-com-ASP-NET-MVC/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Checkpoint-IX---C-lculo-de-IMC---Server-Side-com-ASP-NET-MVC/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-fwvye1kk6k
